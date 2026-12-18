@@ -4,7 +4,8 @@ Apresentação interativa em 3 telas para a formatura (Prof. Marcos Nunes, Matem
 
 1. Mapa do campus com o botão **Ciência da Computação**
 2. O curso em números (contadores animados)
-3. Gráficos interativos (rosca, barras, radar), nuvem de palavras com sorteio e QR Code para acessar o site
+3. Gráficos interativos (rosca, barras, radar) e nuvem de palavras com sorteio
+4. Salmo 121:1-2 e o professor segurando o QR Code para acessar o site
 
 Site: https://rub3n1t0.github.io/formatura-cc-unasp/
 
