@@ -109,7 +109,7 @@ body:not([data-s="0"]) #hint{opacity:0}
 .note{font-size:12px;color:var(--muted);margin-top:4px}
 </style>
 <section class="slide" id="s2" aria-label="Gráficos por disciplina">
-  <div class="head"><h2>Aulas por disciplina</h2><span class="tag">Ciência da Computação</span><button id="vidBtn" aria-label="Abrir vídeo"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>Assistir ao vídeo</button></div>
+  <div class="head"><h2>Aulas por disciplina</h2><span class="tag">Ciência da Computação</span></div>
   <div class="grid">
     <div class="card">
       <h3>Share de aulas</h3><p>Toque numa disciplina para destacá-la em todos os gráficos</p>
@@ -149,6 +149,7 @@ body:not([data-s="0"]) #hint{opacity:0}
     <blockquote>Levantarei os meus olhos para os montes, de onde vem o meu socorro. O meu socorro vem do Senhor, que fez o céu e a terra.</blockquote>
     <p>Salmos 121:1-2</p>
     <small>Almeida Revista e Corrigida</small>
+    <button id="vidBtn" aria-label="Abrir vídeo"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>Assistir ao vídeo</button>
   </div>
   <div class="prof">
     <img src="professor.png" alt="Professor Marcos Nunes segurando um QR Code para acessar este site">
@@ -177,7 +178,7 @@ dialog input{flex:1 1 260px;font-size:16px;padding:10px 12px;border:1px solid #c
 dialog .b{border:0;border-radius:10px;padding:10px 16px;min-height:44px;font-weight:600}
 .b1{background:var(--orange);color:#fff}.b2{background:#e8eefb;color:var(--ink)}
 #edit{display:none}#edit.on{display:flex}
-#vidBtn{margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--orange);color:#fff;border:2px solid #fff;border-radius:99px;padding:.45em 1.1em .45em .8em;min-height:44px;font:600 clamp(14px,1.1vw,18px) Oswald,sans-serif;letter-spacing:.03em;box-shadow:0 6px 18px rgba(0,0,0,.3);animation:pulse 2.4s infinite}
+#vidBtn{margin:1.6em auto 0;display:flex;align-items:center;gap:8px;background:var(--orange);color:#fff;border:2px solid #fff;border-radius:99px;padding:.45em 1.1em .45em .8em;min-height:44px;font:600 clamp(14px,1.1vw,18px) Oswald,sans-serif;letter-spacing:.03em;box-shadow:0 6px 18px rgba(0,0,0,.3);animation:pulse 2.4s infinite}
 #vidBtn:hover{transform:scale(1.04)}
 #vdlg{padding:12px;background:#061a5c;border:2px solid #fff;max-width:none}
 #vdlg video{display:block;height:min(80vh,900px);max-width:88vw;border-radius:12px;background:#000}
